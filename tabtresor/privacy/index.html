@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TabTresor – Datenschutz / Privacy</title>
+<meta name="description" content="Datenschutzerklärung der Browser-Erweiterung TabTresor von pegton. / Privacy policy of the TabTresor browser extension by pegton.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zapparelo.github.io/tabtresor/privacy/">
+<style>
+:root{--ink:#1c2633;--ink-2:#4a5566;--line:#e4e1da;--paper:#faf8f4;--card:#fff;--brass-d:#8f5b1d;--brass-l:#f6ead8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:36px 22px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.brand img{width:32px;height:32px;border-radius:7px}
+.brand span{color:var(--ink-2);font-weight:400;font-size:14px;margin-left:auto}
+nav{margin:18px 0 6px}
+nav a{display:inline-block;margin-right:8px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);text-decoration:none;font-size:14px}
+h1{font-size:28px;line-height:1.25;margin:28px 0 8px}
+h2{font-size:19px;margin:30px 0 8px}
+.meta{color:var(--ink-2);margin:4px 0}
+.short{background:var(--brass-l);border-radius:10px;padding:14px 18px;margin:18px 0}
+.short h2{margin-top:0}
+a{color:var(--brass-d)}
+code{background:#efe9df;padding:1px 5px;border-radius:4px;font-size:14px;word-break:break-all}
+ol,ul{padding-left:22px}
+li{margin:6px 0}
+hr{border:0;border-top:1px solid var(--line);margin:56px 0 10px}
+footer{margin-top:50px;color:var(--ink-2);font-size:14px}
+@media (prefers-color-scheme:dark){
+:root{--ink:#e8e6e1;--ink-2:#b9b4aa;--line:#33383f;--paper:#16191d;--card:#1f2328;--brass-d:#d9a35a;--brass-l:#3a2d1b}
+nav a{background:var(--card)}
+code{background:#2a2f36}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><img src="icon128.png" alt="" width="32" height="32"> TabTresor <span>pegton</span></div>
+<nav aria-label="Sprache / Language"><a href="#de">Deutsch</a><a href="#en" lang="en">English</a></nav>
+
+<section id="de">
+<h1>Datenschutzerklärung für TabTresor</h1>
+<p class="meta">Stand: 11. Dezember 2026</p>
+<p><strong>Anbieter:</strong> pegton. Kontakt: über die Produktseite <a href="https://pegton.gumroad.com/l/tabtresor">https://pegton.gumroad.com/l/tabtresor</a> (Kontakt-Schaltfläche dort).</p>
+
+<div class="short">
+<h2>Kurz gesagt</h2>
+<p>TabTresor speichert deine Tabs ausschließlich lokal in deinem Browser und, wenn du es auslöst, als Datei in deinem Download-Ordner. Es gibt kein Konto, keine Werbung, kein Tracking und keine Analyse. Wir als Anbieter sehen deine Tabs nie.</p>
+</div>
+
+<h2>Welche Daten verarbeitet die Erweiterung?</h2>
+<ol>
+<li><strong>Gesicherte Tabs:</strong> Titel und Adresse (URL) der Tabs, die du sicherst, sowie Zeitpunkt und Name der Sicherung. Sie liegen im lokalen Speicher deines Browsers (<code>storage.local</code>) und werden nicht übertragen.</li>
+<li><strong>Autosave-Verlauf (Pro, nur wenn eingeschaltet):</strong> Titel und Adressen deiner offenen Tabs, bis zu 12 Stände, ebenfalls nur lokal.</li>
+<li><strong>Backup- und Export-Dateien:</strong> werden nur in deinen Download-Ordner geschrieben. Wohin du diese Dateien danach kopierst, entscheidest du.</li>
+<li><strong>Einstellungen und Lizenzstatus:</strong> lokal gespeichert. Ist Pro aktiviert, gehören dazu der Lizenzschlüssel und, falls Gumroad sie mitliefert, die E-Mail-Adresse des Kaufs (für die Anzeige „Lizenziert für …“). Auch diese Angaben bleiben lokal.</li>
+</ol>
+
+<h2>Verbindung zu Gumroad (nur bei Pro)</h2>
+<p>Wenn du einen Lizenzschlüssel aktivierst, sendet TabTresor <strong>nur den Schlüssel</strong> und die Produktkennung an die Lizenzprüfung von Gumroad (<code>https://api.gumroad.com/v2/licenses/verify</code>). Bevor die Erweiterung dafür auf Gumroad zugreifen darf, fragt der Browser dich um Erlaubnis; in Firefox wirst du zusätzlich gefragt, ob du zustimmst, dass der Schlüssel den Browser verlässt. Danach wird der Schlüssel etwa einmal im Monat erneut geprüft. Dabei wird technisch bedingt deine IP-Adresse an Gumroad übermittelt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des Kaufvertrags). Gumroad verarbeitet Daten nach eigener Datenschutzerklärung: <a href="https://gumroad.com/privacy">https://gumroad.com/privacy</a>. Den Kauf selbst wickelt Gumroad als Verkäufer (Merchant of Record) ab; dafür gilt ebenfalls deren Datenschutzerklärung.</p>
+<p>Ohne Pro-Aktivierung stellt TabTresor keinerlei Verbindung nach außen her. Favicons oder andere Inhalte werden nicht von fremden Servern geladen.</p>
+
+<h2>Speicherdauer und Löschung</h2>
+<p>Deine Daten bleiben, bis du sie in TabTresor löschst oder die Erweiterung entfernst. Beim Entfernen löscht der Browser den lokalen Speicher. Den Lizenzschlüssel kannst du jederzeit über „Schlüssel entfernen“ löschen. Backup-Dateien in deinem Download-Ordner bleiben, bis du sie selbst löschst (automatische Backups werden nach der von dir gewählten Anzahl aufgeräumt).</p>
+
+<h2>Deine Rechte</h2>
+<p>Da wir keine Daten über dich speichern, liegen alle Daten bei dir. Zu den Daten, die Gumroad bei Kauf und Lizenzprüfung verarbeitet, hast du die Rechte aus Art. 15–21 DSGVO (Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch) sowie ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde.</p>
+
+<h2>Kontakt</h2>
+<p>Fragen zum Datenschutz: über die Kontakt-Schaltfläche auf <a href="https://pegton.gumroad.com/l/tabtresor">https://pegton.gumroad.com/l/tabtresor</a>.</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Privacy Policy for TabTresor</h1>
+<p class="meta">Last updated: 11 December 2026</p>
+<p><strong>Provider:</strong> pegton. Contact: via the product page <a href="https://pegton.gumroad.com/l/tabtresor">https://pegton.gumroad.com/l/tabtresor</a> (contact button there).</p>
+
+<div class="short">
+<h2>In short</h2>
+<p>TabTresor stores your tabs only locally in your browser and, when you trigger it, as a file in your Downloads folder. There is no account, no ads, no tracking and no analytics. We, the developer, never see your tabs.</p>
+</div>
+
+<h2>What data does the extension handle?</h2>
+<ol>
+<li><strong>Saved tabs:</strong> title and address (URL) of the tabs you save, plus the time and name of each save. Kept in your browser's local storage (<code>storage.local</code>) and never transmitted.</li>
+<li><strong>Autosave history (Pro, only when switched on):</strong> titles and addresses of your open tabs, up to 12 states, also local only.</li>
+<li><strong>Backup and export files:</strong> written only to your Downloads folder. Where you copy them afterwards is up to you.</li>
+<li><strong>Settings and license status:</strong> stored locally. When Pro is activated, this includes the license key and, if Gumroad returns it, the email address of the purchase (shown as “Licensed to …”). These stay local as well.</li>
+</ol>
+
+<h2>Connection to Gumroad (Pro only)</h2>
+<p>When you activate a license key, TabTresor sends <strong>only the key</strong> and the product ID to Gumroad's license verification endpoint (<code>https://api.gumroad.com/v2/licenses/verify</code>). Before the extension may reach Gumroad for this, your browser asks for your permission; in Firefox you are also asked to agree that the key leaves the browser. After that the key is re-checked roughly once a month. For technical reasons your IP address reaches Gumroad in the process. The legal basis is Art. 6(1)(b) GDPR (performance of the purchase contract). Gumroad processes data under its own policy: <a href="https://gumroad.com/privacy">https://gumroad.com/privacy</a>. Gumroad also handles the purchase itself as merchant of record, under the same policy.</p>
+<p>Without a Pro activation TabTresor makes no outside connections at all. Favicons and other content are not loaded from third-party servers.</p>
+
+<h2>Retention and deletion</h2>
+<p>Your data stays until you delete it in TabTresor or remove the extension; removing it makes the browser delete the local storage. You can delete the license key at any time with “Remove key”. Backup files in your Downloads folder stay until you delete them (automatic backups are cleaned up after the number you choose).</p>
+
+<h2>Your rights</h2>
+<p>Since we store no data about you, all data stays with you. For the data Gumroad processes during purchase and license checks, you have the rights under Art. 15–21 GDPR (access, rectification, erasure, restriction, portability, objection) and the right to lodge a complaint with a supervisory authority.</p>
+
+<h2>Contact</h2>
+<p>Privacy questions: via the contact button on <a href="https://pegton.gumroad.com/l/tabtresor">https://pegton.gumroad.com/l/tabtresor</a>.</p>
+</section>
+
+<footer>TabTresor · pegton · <a href="https://pegton.gumroad.com/l/tabtresor">pegton.gumroad.com</a></footer>
+</main>
+</body>
+</html>
