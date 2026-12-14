@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Archivino – Datenschutz / Privacy</title>
+<meta name="description" content="Datenschutzerklärung der Browser-Erweiterung Archivino von pegton. / Privacy policy of the Archivino browser extension by pegton.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zapparelo.github.io/archivino/privacy/">
+<style>
+:root{--ink:#1c2633;--ink-2:#4a5566;--line:#e4e1da;--paper:#faf8f4;--card:#fff;--brass-d:#4b3fb5;--brass-l:#e9e6fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:36px 22px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.brand img{width:32px;height:32px;border-radius:7px}
+.brand span{color:var(--ink-2);font-weight:400;font-size:14px;margin-left:auto}
+nav{margin:18px 0 6px}
+nav a{display:inline-block;margin-right:8px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);text-decoration:none;font-size:14px}
+h1{font-size:28px;line-height:1.25;margin:28px 0 8px}
+h2{font-size:19px;margin:30px 0 8px}
+.meta{color:var(--ink-2);margin:4px 0}
+.short{background:var(--brass-l);border-radius:10px;padding:14px 18px;margin:18px 0}
+.short h2{margin-top:0}
+a{color:var(--brass-d)}
+code{background:#efe9df;padding:1px 5px;border-radius:4px;font-size:14px;word-break:break-all}
+ol,ul{padding-left:22px}
+li{margin:6px 0}
+hr{border:0;border-top:1px solid var(--line);margin:56px 0 10px}
+footer{margin-top:50px;color:var(--ink-2);font-size:14px}
+@media (prefers-color-scheme:dark){
+:root{--ink:#e8e6e1;--ink-2:#b9b4aa;--line:#33383f;--paper:#16191d;--card:#1f2328;--brass-d:#a99cff;--brass-l:#2c2750}
+nav a{background:var(--card)}
+code{background:#2a2f36}
+}
+</style>
+<link rel="icon" href="https://zapparelo.github.io/extensions/img/archivino.png">
+</head>
+<body>
+<main>
+<div class="brand"><img src="icon128.png" alt="" width="32" height="32"> Archivino <span>pegton</span></div>
+<nav aria-label="Sprache / Language"><a href="#de">Deutsch</a><a href="#en" lang="en">English</a></nav>
+<section id="de" lang="de">
+<h1>Datenschutzerklärung für Archivino</h1><p class="meta">Stand: 14. Dezember 2026</p>
+<p><strong>Anbieter:</strong> pegton. Kontakt: über die Produktseite <a href="https://pegton.gumroad.com/l/archivino">https://pegton.gumroad.com/l/archivino</a> (Kontakt-Button dort).</p>
+<h2>Kurz gesagt</h2>
+<p>Archivino speichert Chats aus ChatGPT, Claude und Gemini als Dateien auf deinem eigenen Rechner. Es hat keinen Server. Deine Chats werden in deinem Browser gelesen und auf deine Festplatte geschrieben; sie werden nie an uns oder an Dritte gesendet. Kein Konto, keine Cloud, keine Werbung, kein Tracking, keine Statistik. Wir als Entwickler sehen deine Chats nie.</p>
+<h2>Welche Daten verarbeitet die Erweiterung?</h2>
+<ol>
+<li><strong>Der Chat, den du exportierst:</strong> Wenn du auf chatgpt.com, claude.ai oder gemini.google.com auf das Archivino-Symbol klickst oder das Tastenkürzel drückst, liest Archivino Nachrichten, Titel und Adresse des Chats, der in diesem Tab offen ist (Browser-Berechtigung „activeTab“, nur für diesen Tab und nur in diesem Moment). Daraus wird eine Markdown- oder JSON-Datei, die in deinem Download-Ordner gespeichert wird (Berechtigung „downloads“), oder der Text kommt in die Zwischenablage, wenn du „Kopieren“ wählst.</li>
+<li><strong>Auto-Archiv und Massen-Export (Pro, nur wenn du sie einschaltest):</strong> Für jede Seite, die du einschaltest (ChatGPT, Claude und/oder Gemini), fragt dein Browser zuerst, ob Archivino auf diese Seite zugreifen darf. Danach liest Archivino dort den offenen Chat, wenn eine Antwort fertig ist (oder wenn du den Chat verlässt), und aktualisiert die Datei auf deiner Festplatte. Der Massen-Export öffnet die Chats aus der Seitenleiste dieser Seite nacheinander in einem Hintergrund-Tab, speichert sie und schließt den Tab wieder. Er läuft nur, wenn du ihn startest.</li>
+<li><strong>Lokaler Archiv-Index:</strong> Titel, Adresse, Datum, Anzahl der Nachrichten und der Text archivierter Chats werden in der lokalen Datenbank deines Browsers (IndexedDB) gespeichert, damit du sie durchsuchen kannst. Sie verlassen deinen Browser nie. Einzelne Chats kannst du in den Einstellungen aus dem Index entfernen; wenn du die Erweiterung entfernst, wird der Index gelöscht. Gespeicherte Dateien bleiben auf deiner Festplatte, bis du sie löschst.</li>
+<li><strong>Importe (Pro):</strong> Wählst du eine conversations.json aus deinem offiziellen ChatGPT- oder Claude-Datenexport, liest Archivino diese Datei lokal und nimmt die Chats in den Index auf (und speichert sie auf Wunsch als Dateien). Die Datei wird nicht hochgeladen.</li>
+<li><strong>Einstellungen und Lizenzstatus:</strong> deine Einstellungen (Seiten, Formate, Ordnername) sowie dein Lizenzschlüssel und ob er gültig ist, lokal gespeichert.</li>
+</ol>
+<p>Der Inhalt deiner Chats kann personenbezogene Daten enthalten, auch über andere Personen, wenn du über sie geschrieben hast. Archivino kopiert ihn nur auf deinen Wunsch von der Chat-Seite auf deinen eigenen Rechner.</p>
+<h2>Verbindung zu Gumroad (nur Pro)</h2>
+<p>Wenn du einen Lizenzschlüssel aktivierst, sendet Archivino <strong>nur den Schlüssel</strong> und die Produkt-ID an den Lizenzprüfdienst von Gumroad (<a href="https://api.gumroad.com/v2/licenses/verify">https://api.gumroad.com/v2/licenses/verify</a>) und prüft ihn etwa einmal im Monat erneut. Vor der ersten Prüfung fragt dein Browser um Erlaubnis. Gumroad antwortet mit den Kaufdaten, einschließlich der beim Kauf verwendeten E-Mail-Adresse; Archivino nutzt die Antwort nur, um zu entscheiden, ob der Schlüssel gültig ist, und speichert die E-Mail-Adresse nicht. Datenschutzerklärung von Gumroad: <a href="https://gumroad.com/privacy">https://gumroad.com/privacy</a>. Den Kauf selbst wickelt Gumroad als Verkäufer (Merchant of Record) ab.</p>
+<h2>Was wir nicht tun</h2>
+<p>Keine Statistik, keine Werbung, kein Verkauf oder Weitergeben von Daten, kein nachgeladener Code, kein Zugriff auf andere Webseiten als die drei KI-Chat-Seiten, und auf diese nur wie oben beschrieben.</p>
+<h2>Deine Rechte</h2>
+<p>Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, dich bei einer Aufsichtsbehörde zu beschweren. Da alle Daten auf deinem Gerät bleiben, kannst du sie jederzeit selbst löschen: Chats in den Einstellungen aus dem Index entfernen, die Dateien in deinem Download-Ordner löschen oder die Erweiterung entfernen. Bei Fragen nutze den Kontakt-Button auf der Produktseite.</p>
+<h2>Änderungen</h2>
+<p>Ändert sich diese Erklärung, wird die neue Fassung mit neuem Datum unter <a href="https://zapparelo.github.io/archivino/privacy/">https://zapparelo.github.io/archivino/privacy/</a> veröffentlicht.</p>
+</section>
+<hr>
+<section id="en" lang="en">
+<h1>Privacy Policy for Archivino</h1><p class="meta">Last updated: 14 December 2026</p>
+<p><strong>Provider:</strong> pegton. Contact: via the product page <a href="https://pegton.gumroad.com/l/archivino">https://pegton.gumroad.com/l/archivino</a> (contact button there).</p>
+<h2>In short</h2>
+<p>Archivino saves chats from ChatGPT, Claude and Gemini as files on your own computer. It has no server. Your chats are read in your browser and written to your disk; they are never sent to us or anyone else. No account, no cloud, no ads, no tracking, no analytics. We, the developer, never see your chats.</p>
+<h2>What data does the extension handle?</h2>
+<ol>
+<li><strong>The chat you export:</strong> when you click the Archivino icon or press its shortcut on chatgpt.com, claude.ai or gemini.google.com, Archivino reads the messages, title and address of the chat that is open in that tab (browser permission &quot;activeTab&quot;, only for that tab and only at that moment). It turns them into a Markdown or JSON file and saves it in your Downloads folder (permission &quot;downloads&quot;), or copies it to your clipboard if you choose &quot;Copy&quot;.</li>
+<li><strong>Auto-archive and bulk export (Pro, only if you switch them on):</strong> for each site you switch on (ChatGPT, Claude and/or Gemini), your browser first asks you to allow access to that site. Archivino then reads the open chat on that site after an answer is finished (or when you leave the chat) and updates the file on your disk. Bulk export opens the chats listed in that site's sidebar one by one in a background tab, saves them and closes the tab. It runs only when you start it.</li>
+<li><strong>Local archive index:</strong> title, address, date, message count and the text of archived chats are stored in your browser's local database (IndexedDB) so you can search them. They never leave your browser. You can remove single chats from the index in the settings; removing the extension deletes the index. Files you saved stay on your disk until you delete them.</li>
+<li><strong>Imports (Pro):</strong> if you choose a conversations.json from your official ChatGPT or Claude data export, Archivino reads that file locally and adds the chats to the index (and, if you want, saves them as files). The file is not uploaded.</li>
+<li><strong>Settings and license status:</strong> your settings (sites, formats, folder name) and your license key with its validity, stored locally.</li>
+</ol>
+<p>The content of your chats may include personal data, including about other people if you wrote about them. Archivino only copies it from the chat page to your own computer, at your request.</p>
+<h2>Connection to Gumroad (Pro only)</h2>
+<p>When you activate a license key, Archivino sends <strong>only the key</strong> and the product ID to Gumroad's license verification service (<a href="https://api.gumroad.com/v2/licenses/verify">https://api.gumroad.com/v2/licenses/verify</a>), and re-checks it about once a month. Your browser asks for your permission before the first check. Gumroad answers with the purchase details, including the email address used for the purchase; Archivino only uses the answer to decide whether the key is valid and does not store the email address. Gumroad's privacy policy: <a href="https://gumroad.com/privacy">https://gumroad.com/privacy</a>. The purchase itself is processed by Gumroad as merchant of record.</p>
+<h2>What we don't do</h2>
+<p>No analytics, no ads, no selling or sharing of data, no remote code, no access to any website other than the three AI chat sites, and to those only as described above.</p>
+<h2>Your rights</h2>
+<p>Under the GDPR you have the right to access, rectification, erasure, restriction, data portability and objection, and the right to lodge a complaint with a supervisory authority. As all data stays on your device, you can delete it yourself at any time: remove chats from the index in the settings, delete the files in your Downloads folder, or remove the extension. For questions, use the contact button on the product page.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at <a href="https://zapparelo.github.io/archivino/privacy/">https://zapparelo.github.io/archivino/privacy/</a> with a new date.</p>
+</section>
+<footer>Archivino · pegton · <a href="https://pegton.gumroad.com/l/archivino">pegton.gumroad.com/l/archivino</a> · <a href="/archivino/">Archivino</a> · <a href="/impressum/">Impressum</a> · <a href="/en/legal-notice/">Legal notice</a></footer>
+</main>
+</body>
+</html>
