@@ -1,0 +1,12 @@
+# Links to the Etsy shop "pegton cut files" (laser-cut SVG/DXF files).
+# Leave a value empty ("") until the real URL exists. Empty values render a clearly
+# marked "coming soon" placeholder instead of a link, so no fake URL is ever shown.
+# Fill in full https://www.etsy.com/... URLs.
+shop_url: ""
+section_url: ""     # optional: the "pegton cut files" shop section
+listings: []
+# Example once listings are live:
+# listings:
+#   - title_en: "Finger joint box with lid, laser cut file"
+#     title_de: "Fingerzinken-Box mit Deckel, Laser-Schnittdatei"
+#     url: "https://www.etsy.com/listing/XXXXXXXXX/..."
