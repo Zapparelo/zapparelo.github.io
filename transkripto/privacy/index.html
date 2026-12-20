@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transkripto – Datenschutz / Privacy</title>
+<meta name="description" content="Datenschutzerklärung der Browser-Erweiterung Transkripto von pegton. / Privacy policy of the Transkripto browser extension by pegton.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zapparelo.github.io/transkripto/privacy/">
+<link rel="icon" href="/extensions/img/transkripto.png">
+<style>
+:root{--ink:#1c2633;--ink-2:#4a5566;--line:#e4e1da;--paper:#faf8f4;--card:#fff;--brass-d:#17635a;--brass-l:#e2f0ec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding:36px 22px 80px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px}
+.brand img{width:32px;height:32px;border-radius:7px}
+.brand span{color:var(--ink-2);font-weight:400;font-size:14px;margin-left:auto}
+nav{margin:18px 0 6px}
+nav a{display:inline-block;margin-right:8px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);text-decoration:none;font-size:14px}
+h1{font-size:28px;line-height:1.25;margin:28px 0 8px}
+h2{font-size:19px;margin:30px 0 8px}
+.meta{color:var(--ink-2);margin:4px 0}
+.short{background:var(--brass-l);border-radius:10px;padding:14px 18px;margin:18px 0}
+.short h2{margin-top:0}
+a{color:var(--brass-d)}
+code{background:#efe9df;padding:1px 5px;border-radius:4px;font-size:14px;word-break:break-all}
+ol,ul{padding-left:22px}
+li{margin:6px 0}
+hr{border:0;border-top:1px solid var(--line);margin:56px 0 10px}
+footer{margin-top:50px;color:var(--ink-2);font-size:14px}
+@media (prefers-color-scheme:dark){
+:root{--ink:#e8e6e1;--ink-2:#b9b4aa;--line:#33383f;--paper:#16191d;--card:#1f2328;--brass-d:#7fd1c0;--brass-l:#20403a}
+nav a{background:var(--card)}
+code{background:#2a2f36}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="brand"><img src="icon128.png" alt="" width="32" height="32"> Transkripto <span>pegton</span></div>
+<nav aria-label="Sprache / Language"><a href="#de">Deutsch</a><a href="#en" lang="en">English</a><a href="/transkripto/" lang="en">Transkripto</a></nav>
+<section id="de" lang="de">
+<h1>Datenschutzerklärung für Transkripto</h1>
+<p class="meta">Stand: 14. Dezember 2026</p>
+<p><strong>Anbieter:</strong> pegton. Kontakt: über die Produktseite <a href="https://pegton.gumroad.com/l/transkripto">https://pegton.gumroad.com/l/transkripto</a> (Kontakt-Button dort).</p>
+<div class="short">
+<h2>Kurz gesagt</h2>
+<p>Transkripto liest eine Meeting-Seite nur, wenn du auf das Symbol klickst (oder das Tastenkürzel drückst), und nur in diesem Tab. Für den Sammelexport fragt dein Browser dich einmal pro Tool (Otter, Fireflies, Fathom) um Erlaubnis. Die Transkripte werden in deinem Browser verarbeitet und landen als Dateien in deinem Download-Ordner. Es gibt keinen Server, kein Konto, keine Werbung, kein Tracking und keine Statistik. Wir als Entwickler sehen weder deine Meetings noch die Dateien, die du exportierst.</p>
+</div>
+<h2>Welche Daten verarbeitet die Erweiterung?</h2>
+<ol>
+<li><strong>Transkripte, die du exportierst:</strong> Nach dem Klick liest Transkripto Titel, Datum, Sprechernamen, Zeitstempel und Text des Meetings auf der offenen Seite. Das passiert lokal; nichts wird an uns oder Dritte übertragen. Gespeicherte Dateien (Markdown, Word, TXT, SRT, VTT, JSON, CSV, ZIP) landen nur in deinem Download-Ordner, Kopiertes nur in deiner Zwischenablage.</li>
+<li><strong>Sammelexport:</strong> Wenn du „Alle Meetings exportieren“ nutzt und den Zugriff auf otter.ai, app.fireflies.ai oder fathom.video erlaubst, öffnet Transkripto deine Meetings nacheinander in Hintergrund-Tabs (bei Otter liest es die Liste über die eigene Schnittstelle von otter.ai in deinem Otter-Tab) und schließt die Tabs danach wieder. Dabei wird deine bestehende Anmeldung bei dem Tool genutzt; Transkripto liest oder speichert keine Passwörter oder Anmeldedaten. Den Zugriff kannst du jederzeit in den Erweiterungs-Einstellungen deines Browsers wieder entziehen.</li>
+<li><strong>Lokale Bibliothek:</strong> Exportierte Meetings (Titel, Datum, Sprecher, Text) werden im lokalen Speicher deines Browsers (IndexedDB) abgelegt, damit du sie wiederfindest, durchsuchst und erneut speicherst, und damit der inkrementelle Export weiß, was schon exportiert wurde. Du kannst einzelne Einträge entfernen oder die ganze Bibliothek unter „Bibliothek &amp; Einstellungen“ löschen.</li>
+<li><strong>Umgewandelte Dateien:</strong> .vtt-, .srt-, .txt- oder .json-Dateien, die du zum Umwandeln auswählst, werden lokal gelesen und wie oben in der Bibliothek abgelegt.</li>
+<li><strong>Einstellungen und Lizenzstatus:</strong> lokal gespeichert.</li>
+</ol>
+<h2>Verbindung zu Gumroad (nur Pro)</h2>
+<p>Wenn du einen Lizenzschlüssel aktivierst, sendet Transkripto <strong>nur den Schlüssel</strong> und die Produkt-ID an die Lizenzprüfung von Gumroad (https://api.gumroad.com/v2/licenses/verify). Dein Browser fragt dich vorher um Erlaubnis. Danach wird der Schlüssel etwa einmal im Monat erneut geprüft. Dabei erreicht Gumroad technisch bedingt deine IP-Adresse. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Erfüllung des Kaufvertrags). Gumroad verarbeitet Daten nach eigener Datenschutzerklärung: <a href="https://gumroad.com/privacy">https://gumroad.com/privacy</a>. Auch den Kauf selbst wickelt Gumroad als Verkäufer (Merchant of Record) nach dieser Erklärung ab.</p>
+<p>Abgesehen davon und von den Meeting-Seiten, die du selbst exportierst, baut Transkripto keine Verbindungen auf.</p>
+<h2>Speicherdauer und Löschung</h2>
+<p>Deine Daten bleiben, bis du sie in Transkripto löschst oder die Erweiterung entfernst; beim Entfernen löscht der Browser den lokalen Speicher. Gespeicherte Dateien bleiben, bis du sie löschst.</p>
+<h2>Deine Verantwortung für exportierte Daten</h2>
+<p>Meeting-Transkripte enthalten fast immer personenbezogene Daten anderer Teilnehmer. Du entscheidest, was du exportierst, wo du die Dateien ablegst und wofür du sie nutzt. Dafür gelten das Datenschutzrecht (z. B. die DSGVO), Absprachen in deinem Unternehmen und die Nutzungsbedingungen des jeweiligen Tools.</p>
+<h2>Deine Rechte</h2>
+<p>Da wir keine Daten über dich speichern, bleiben alle Daten bei dir. Für die Daten, die Gumroad beim Kauf und bei der Lizenzprüfung verarbeitet, hast du die Rechte aus Art. 15–21 DSGVO und das Recht auf Beschwerde bei einer Aufsichtsbehörde.</p>
+<h2>Änderungen</h2>
+<p>Ändert sich diese Erklärung, wird die neue Fassung unter dieser Adresse mit neuem Datum veröffentlicht.</p>
+</section>
+<hr>
+<section id="en" lang="en">
+<h1>Privacy Policy for Transkripto</h1>
+<p class="meta">Last updated: 14 December 2026</p>
+<p><strong>Provider:</strong> pegton. Contact: via the product page <a href="https://pegton.gumroad.com/l/transkripto">https://pegton.gumroad.com/l/transkripto</a> (contact button there).</p>
+<div class="short">
+<h2>In short</h2>
+<p>Transkripto reads a meeting page only when you click its icon (or press its shortcut), and only in that tab. For bulk export your browser asks you once per tool (Otter, Fireflies, Fathom). Transcripts are processed inside your browser and saved as files in your Downloads folder. There is no server, no account, no ads, no tracking and no analytics. We, the developer, never see your meetings or the files you export.</p>
+</div>
+<h2>What data does the extension handle?</h2>
+<ol>
+<li><strong>Transcripts you export:</strong> after the click, Transkripto reads the title, date, speaker names, timestamps and text of the meeting on the open page. This happens locally; nothing is sent to us or to third parties. Files you save (Markdown, Word, TXT, SRT, VTT, JSON, CSV, ZIP) go only to your Downloads folder; copied text goes only to your clipboard.</li>
+<li><strong>Bulk export:</strong> when you use "Export all meetings" and allow access to otter.ai, app.fireflies.ai or fathom.video, Transkripto opens your meetings one after another in background tabs (for Otter it reads the list through otter.ai's own interface in your Otter tab) and closes the tabs again. It uses your existing sign-in to that tool; Transkripto never reads or stores passwords or credentials. You can revoke the access at any time in your browser's extension settings.</li>
+<li><strong>Local library:</strong> exported meetings (title, date, speakers, text) are kept in your browser's local storage (IndexedDB) so you can find, search and save them again, and so incremental export knows what was already exported. You can remove single entries or delete the whole library under "Library &amp; settings".</li>
+<li><strong>Converted files:</strong> .vtt, .srt, .txt or .json files you choose to convert are read locally and kept in the library as above.</li>
+<li><strong>Settings and license status:</strong> stored locally.</li>
+</ol>
+<h2>Connection to Gumroad (Pro only)</h2>
+<p>When you activate a license key, Transkripto sends <strong>only the key</strong> and the product ID to Gumroad's license verification endpoint (https://api.gumroad.com/v2/licenses/verify). Your browser asks for your permission first. After that the key is re-checked roughly once a month. For technical reasons your IP address reaches Gumroad in the process. The legal basis is Art. 6(1)(b) GDPR (performance of the purchase contract). Gumroad processes data under its own policy: <a href="https://gumroad.com/privacy">https://gumroad.com/privacy</a>. Gumroad also handles the purchase itself as merchant of record, under the same policy.</p>
+<p>Apart from that and the meeting pages you export yourself, Transkripto makes no connections.</p>
+<h2>Retention and deletion</h2>
+<p>Your data stays until you delete it in Transkripto or remove the extension; removing it makes the browser delete the local storage. Files you saved stay until you delete them.</p>
+<h2>Your responsibility for exported data</h2>
+<p>Meeting transcripts almost always contain personal data of other participants. You decide what you export, where you keep the files and what you use them for. Data protection law (such as the GDPR), your organisation's rules and the terms of the tool apply to that use.</p>
+<h2>Your rights</h2>
+<p>Since we store no data about you, all data stays with you. For the data Gumroad processes during purchase and license checks, you have the rights under Art. 15–21 GDPR and the right to lodge a complaint with a supervisory authority.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new date.</p>
+</section>
+<footer>Transkripto · pegton · <a href="https://pegton.gumroad.com/l/transkripto">pegton.gumroad.com</a></footer>
+</main>
+</body>
+</html>
