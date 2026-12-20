@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BelegBox — 1-Klick-Rechnungs- &amp; Beleg-Sammler (Chrome, Edge, Firefox)</title>
+  <meta name="description" content="Sammelt Rechnungen und Belege lokal im Browser von Amazon, Stripe, PayPal, GitHub und jeder Website als automatisch benanntes ZIP-Archiv + CSV für Excel.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://zapparelo.github.io/de/belegbox/">
+  <link rel="alternate" hreflang="de" href="https://zapparelo.github.io/de/belegbox/">
+  <link rel="alternate" hreflang="en" href="https://zapparelo.github.io/belegbox/">
+  <link rel="alternate" hreflang="x-default" href="https://zapparelo.github.io/belegbox/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="pegton">
+  <meta property="og:title" content="BelegBox — 1-Klick-Rechnungs- &amp; Beleg-Sammler">
+  <meta property="og:description" content="100 % lokale Browser-Erweiterung für Chrome, Edge und Firefox. Rechnungen &amp; Belege als sortiertes ZIP-Archiv + CSV für Excel exportieren.">
+  <meta property="og:url" content="https://zapparelo.github.io/de/belegbox/">
+  <meta property="og:image" content="https://zapparelo.github.io/belegbox/og-belegbox.png">
+  <link rel="icon" href="/belegbox/icon128.png">
+  <style>
+:root{--bg:#f8fafc;--card:#ffffff;--border:#e2e8f0;--text:#0f172a;--muted:#475569;--primary:#059669;--primary-dark:#065f46;--soft:#ecfdf5}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:24px 20px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--border);margin-bottom:32px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text);font-weight:700;font-size:18px}
+nav{display:flex;gap:16px;font-size:14px}
+nav a{color:var(--muted);text-decoration:none;font-weight:500}
+nav a:hover{color:var(--primary)}
+.hero{background:linear-gradient(135deg,#064e3b 0%,#0f172a 100%);color:#fff;border-radius:16px;padding:36px 32px;margin-bottom:28px}
+.hero h1{margin:0 0 12px;font-size:32px;line-height:1.2}
+.hero p{margin:0 0 20px;color:#cbd5e1;font-size:16px;max-width:680px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.pill{background:rgba(16,185,129,.18);border:1px solid rgba(52,211,153,.45);color:#d1fae5;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.cta-note{display:inline-block;background:#059669;color:#fff;padding:10px 18px;border-radius:10px;font-weight:600;font-size:14px;text-decoration:none}
+.shot{margin:28px 0;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:12px;box-shadow:0 4px 16px rgba(15,23,42,.06)}
+.shot img{display:block;width:100%;height:auto;border-radius:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:28px 0}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card h2,.card h3{margin:0 0 8px;font-size:17px;color:var(--text)}
+.card p,.card li{color:var(--muted);font-size:14px;margin:0}
+.card ul{padding-left:18px;margin:8px 0 0}
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin:28px 0}
+.price{font-size:28px;font-weight:800;color:var(--primary-dark);margin:8px 0}
+.note{background:var(--soft);border:1px solid #a7f3d0;color:var(--primary-dark);border-radius:10px;padding:14px 16px;font-size:14px;margin-top:24px}
+footer{margin-top:44px;padding-top:20px;border-top:1px solid var(--border);font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--primary)}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/de/belegbox/">
+        <img src="/belegbox/icon128.png" alt="BelegBox Icon" width="32" height="32">
+        <span>BelegBox</span>
+      </a>
+      <nav>
+        <a href="/belegbox/privacy/">Datenschutz</a>
+        <a href="/belegbox/">English</a>
+        <a href="/extensions/">Alle Erweiterungen</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>1-Klick-Rechnungs- &amp; Beleg-Sammler</h1>
+      <p>Sammle Rechnungen und Belege direkt lokal in deinem Browser im IndexedDB-Tresor und exportiere ein automatisch benanntes ZIP-Archiv inklusive CSV-Buchungsliste für Excel – 100 % lokal, ohne Cloud-Upload.</p>
+      <div class="pills">
+        <span class="pill">Chrome · Edge · Firefox (MV3)</span>
+        <span class="pill">100 % lokal &amp; DSGVO-sauber</span>
+        <span class="pill">JJJJ/Q1–Q4 ZIP + CSV für Excel</span>
+      </div>
+      <span class="cta-note">Firefox-Add-on zur Prüfung eingereicht · Pro ($29 einmalig) folgt in Kürze</span>
+    </section>
+
+    <div class="shot">
+      <img src="/belegbox/dashboard.png" alt="BelegBox Lokaler Beleg-Tresor Screenshot mit Filtern und ZIP-Export" loading="eager">
+    </div>
+
+    <section class="grid">
+      <div class="card">
+        <h3>Eingebaute Portal-Parser</h3>
+        <p>Enthält spezialisierte Parser für Amazon (DE, US, UK, FR, ES, IT), Stripe Billing &amp; Rechnungen, PayPal-Aktivitäten und GitHub Billing.</p>
+      </div>
+      <div class="card">
+        <h3>Universeller Seiten-Detektor</h3>
+        <p>Funktioniert auf jeder Rechnungs- oder Belegseite: erkennt PDF-Rechnungslinks oder sichert die aktuelle Seite mit einem Klick als druckfertigen HTML-Beleg.</p>
+      </div>
+      <div class="card">
+        <h3>Sortiertes ZIP + CSV für Excel</h3>
+        <p>Benennt Dateien automatisch als <code>JJJJ-MM-TT_Anbieter_Betrag_Rechnungsnr.{pdf|html}</code>, optional in <code>JJJJ/Q1–Q4/</code>-Ordnern, inklusive UTF-8-BOM <code>belege_ledger.csv</code>.</p>
+      </div>
+      <div class="card">
+        <h3>100 % lokaler Tresor</h3>
+        <p>Alle Belege bleiben lokal in der IndexedDB deines Browsers – mit Duplikat-Erkennung, Jahr-/Quartal-/Anbieter-Filtern und direkter Metadaten-Bearbeitung.</p>
+      </div>
+    </section>
+
+    <section class="pricing">
+      <div class="card">
+        <h2>Free</h2>
+        <div class="price">0 $</div>
+        <ul>
+          <li>Vollständiger Seiten-Scan &amp; Universeller Detektor</li>
+          <li>Lokaler IndexedDB-Tresor &amp; Metadaten-Editor</li>
+          <li>CSV-Buchungsliste für Excel</li>
+          <li>Bis zu 5 Belege pro ZIP-Export</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>BelegBox Pro</h2>
+        <div class="price">29 $ <span style="font-size:14px;font-weight:500;color:#475569">einmalig</span></div>
+        <ul>
+          <li>Unbegrenzte Belege pro ZIP-Export</li>
+          <li>Alle Free-Funktionen enthalten</li>
+          <li>Ein Schlüssel für Chrome, Edge &amp; Firefox</li>
+          <li>Kein Abo, kein Konto nötig</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="note">
+      <strong>Transparenter Hinweis zu Portal-Layouts:</strong> Externe Rechnungsportale können ihr Seitenlayout jederzeit ändern. Wenn eine Website ein abweichendes Layout nutzt oder Cross-Origin-PDF-Downloads per CORS blockiert, sichert BelegBox automatisch einen sauberen, druckfertigen HTML-Beleg.
+    </div>
+
+    <footer>
+      <span>© 2026 pegton</span>
+      <span><a href="/belegbox/privacy/">Datenschutz</a> · <a href="/belegbox/">English</a> · <a href="/impressum/">Impressum</a></span>
+    </footer>
+  </div>
+</body>
+</html>
