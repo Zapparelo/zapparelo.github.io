@@ -28,3 +28,11 @@ Die Zahlen stammen aus dem Marktstammdatenregister der Bundesnetzagentur (Stand 
 
 **Außerdem: Geld sparen im Januar**
 - [No-Spend-Januar 2027: Regeln, Tracker und was es wirklich bringt](/no-spend-januar-2027/) · mit Druck-Tracker (Preis frei wählbar)
+
+## Weitere pegton-Bereiche
+
+- **Browser-Erweiterungen:** [Übersicht auf Deutsch](/extensions/de/) · [English overview](/extensions/) — [Archivino](/archivino/de/), [Tabulino](/tabulino/de/), [TabTresor](/tabtresor/de/), [Frasino](/frasino/de/), [Ombrino](/ombrino/de/)
+- **Laser-Cut & CNC-Vorlagen:** [Kostenloser Kerf- & Box-Rechner](/de/laser/) ([English](/laser/)) und 10 fertige SVG/DXF-Vorlagen im [Etsy-Shop Pegton](https://www.etsy.com/shop/Pegton)
+- **Framer-Templates:** [Hochzeits-Website-Templates](/framer/) — Liora auf Gumroad & kostenloses Template Vow & Paper
+- **Planer & Sparchallenges 2027 (PDF & GoodNotes):** [Planer Bundle 2027 Deutsch](https://pegton.gumroad.com/l/planer-bundle-2027), [Digitaler Planer 2027](https://pegton.gumroad.com/l/digitaler-planer-2027), [Sparchallenge 2027](https://pegton.gumroad.com/l/sparchallenge-2027) · [English 2027 Planner Bundle](https://pegton.gumroad.com/l/planner-bundle-2027)
+- **Ratgeber & Guides:** [Alle deutschen Ratgeber](/ratgeber/) · [All English guides](/guides/) · [Impressum](/impressum/)
