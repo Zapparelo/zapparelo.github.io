@@ -1,12 +1,35 @@
-# Links to the Etsy shop "pegton cut files" (laser-cut SVG/DXF files).
-# Leave a value empty ("") until the real URL exists. Empty values render a clearly
-# marked "coming soon" placeholder instead of a link, so no fake URL is ever shown.
-# Fill in full https://www.etsy.com/... URLs.
-shop_url: ""
-section_url: ""     # optional: the "pegton cut files" shop section
-listings: []
-# Example once listings are live:
-# listings:
-#   - title_en: "Finger joint box with lid, laser cut file"
-#     title_de: "Fingerzinken-Box mit Deckel, Laser-Schnittdatei"
-#     url: "https://www.etsy.com/listing/XXXXXXXXX/..."
+# Links to the Etsy shop "Pegton" (laser-cut SVG/DXF files), section "Laser Cut Files".
+# Live listing URLs provided by #3 Etsy/Gumroad on Dec 20, 2026.
+shop_url: "https://www.etsy.com/shop/Pegton"
+section_url: ""
+listings:
+  - title_en: "Christmas tree laser cut files, 3D slot-together"
+    title_de: "Weihnachtsbaum zum Zusammenstecken, Laser-Schnittdateien"
+    url: "https://www.etsy.com/de/listing/4644498144/christmas-tree-laser-cut-files-3d-slot"
+  - title_en: "Christmas gift box with lid, laser cut file"
+    title_de: "Weihnachts-Geschenkbox mit Deckel, Laser-Schnittdatei"
+    url: "https://www.etsy.com/de/listing/4644505277/christmas-gift-box-laser-cut-file-gift"
+  - title_en: "Christmas card holder, laser cut file"
+    title_de: "Halter für Weihnachtskarten, Laser-Schnittdatei"
+    url: "https://www.etsy.com/de/listing/4644505525/christmas-card-holder-laser-cut-file"
+  - title_en: "Laser cut box with lid, hinged finger joint box"
+    title_de: "Box mit Klappdeckel und Fingerzinken, Laser-Schnittdatei"
+    url: "https://www.etsy.com/de/listing/4644499138/laser-cut-box-with-lid-hinged-finger"
+  - title_en: "Display stand laser cut files, 3 tier"
+    title_de: "Verkaufsständer mit 3 Ebenen, Laser-Schnittdateien"
+    url: "https://www.etsy.com/de/listing/4644499388/display-stand-laser-cut-files-3-tier"
+  - title_en: "Desk organizer and pen holder, laser cut file"
+    title_de: "Schreibtisch-Organizer und Stiftehalter, Laser-Schnittdatei"
+    url: "https://www.etsy.com/de/listing/4644508177/desk-organizer-laser-cut-file-pen-holder"
+  - title_en: "Phone stand, laser cut file"
+    title_de: "Handyhalter, Laser-Schnittdatei"
+    url: "https://www.etsy.com/de/listing/4644508545/phone-stand-laser-cut-file-wooden-phone"
+  - title_en: "Jewelry box with hinged lid, laser cut file"
+    title_de: "Schmuckkästchen mit Klappdeckel, Laser-Schnittdatei"
+    url: "https://www.etsy.com/de/listing/4644508851/jewelry-box-laser-cut-file-hinged"
+  - title_en: "Earring and keychain display stand, laser cut file"
+    title_de: "Aufsteller für Ohrringe und Schlüsselanhänger, Laser-Schnittdatei"
+    url: "https://www.etsy.com/de/listing/4644509081/earring-display-stand-laser-cut-file"
+  - title_en: "Tea box with dividers, laser cut file"
+    title_de: "Teebox mit Trennwänden, Laser-Schnittdatei"
+    url: "https://www.etsy.com/de/listing/4644502668/tea-box-laser-cut-file-tea-organizer-box"
