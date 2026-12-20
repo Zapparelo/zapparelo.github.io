@@ -30,7 +30,7 @@ Here's how a daily "creator digest" works in n8n, and what to watch out for.
 
 ## What it costs
 
-With the [video transcripts Actor](https://apify.com/pegton/video-transcripts) on Apify, a video with captions costs $0.01. Speech-to-text costs $0.01 per started 2 minutes of audio, and failed or private videos are free. Ten channels with about 15 new videos a week come to about **$0.65 a month**, plus a few cents for a small model such as gpt-4o-mini. With a local Ollama model, the AI step costs nothing.
+With the [video transcripts Actor](https://apify.com/pegton/video-transcripts) on Apify, a video with captions costs $0.005. Speech-to-text costs $0.01 per started 2 minutes of audio, and failed or private videos are free. Ten channels with about 15 new videos a week produce about 650 videos a month. If all of them have captions, that costs about **$3.25 a month**, plus a few cents for a small model such as gpt-4o-mini. With a local Ollama model, the AI step costs nothing.
 
 ## Ready-made: Creator Watch for n8n
 
