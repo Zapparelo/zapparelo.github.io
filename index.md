@@ -36,3 +36,4 @@ Die Zahlen stammen aus dem Marktstammdatenregister der Bundesnetzagentur (Stand 
 - **Framer-Templates:** [Hochzeits-Website-Templates](/framer/) — Liora auf Gumroad & kostenloses Template Vow & Paper
 - **Planer & Sparchallenges 2027 (PDF & GoodNotes):** [Planer Bundle 2027 Deutsch](https://pegton.gumroad.com/l/planer-bundle-2027), [Digitaler Planer 2027](https://pegton.gumroad.com/l/digitaler-planer-2027), [Sparchallenge 2027](https://pegton.gumroad.com/l/sparchallenge-2027) · [English 2027 Planner Bundle](https://pegton.gumroad.com/l/planner-bundle-2027)
 - **Ratgeber & Guides:** [Alle deutschen Ratgeber](/ratgeber/) · [All English guides](/guides/) · [Impressum](/impressum/)
+- **Sammlerstücke:** [SquishyAlarm DE – NeeDoh & Squishys in Deutschland](https://zapparelo.github.io/squishy-alarm/) — kostenlose Beobachtungsliste und Wiederverkaufsrechner
